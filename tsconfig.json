@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    // Environment Settings
+    "module": "commonjs", // Keeps CJS as required by the workshop/ts-node setup
+    "target": "es2017",
+
+    // Essential NestJS/Decorators
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+
+    // Module Resolution for CommonJS environment
+    "moduleResolution": "node",
+
+    // Style and Strictness
+    "strict": true,
+    "skipLibCheck": true,
+
+    // Removed or set to false to fix TS1295
+    "verbatimModuleSyntax": false, // <-- FIX 1: Set to false
+    "isolatedModules": false,      // <-- FIX 2: Set to false
+    
+    // Other previously active options
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "moduleDetection": "auto" // Changed from "force" to "auto" (or remove)
+  }
+}
